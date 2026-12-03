@@ -1,4 +1,5 @@
-#Arduino RC Car
+Arduino RC Car
+
 I built and coded an RC car to move in a direction using my hand.
 
 | **Engineer** | **School** | **Area of Interest** | **Grade** |
