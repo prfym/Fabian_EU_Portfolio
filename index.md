@@ -14,8 +14,8 @@ My final milestone, I've come a long way from where I started just a couple of m
 
 [![Final Arduino Project](https://res.cloudinary.com/marcomontalbano/image/upload/v1682461069/video_to_markdown/images/youtube--IPL8EP8abRU-c05b58ac6eb4c4700831b2b3070cd403.jpg)](https://www.youtube.com/watch?v=IPL8EP8abRU "Final Arduino Project")
 
-# Final Schematic Sir Kickington 
-![Relevant Name]<img width="1095" height="599" alt="2026_12_03_0si_Kleki" src="https://github.com/user-attachments/assets/af575fc0-70a6-40a3-ad9c-ec502b34e4b5" />
+# Final Schematic 
+[How the hand following placement looks]<img width="1095" height="599" alt="2026_12_03_0si_Kleki" src="https://github.com/user-attachments/assets/af575fc0-70a6-40a3-ad9c-ec502b34e4b5" />
 
 
 
