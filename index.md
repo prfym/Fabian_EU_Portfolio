@@ -6,8 +6,7 @@ I built and coded an RC car to move in a direction using my hand.
 |:--:|:--:|:--:|:--:|
 | Fabian Martinez| East High School | Mechanical/Automotive Engineering | Senior 
 
-Final project photo <img width="3024" height="4032" alt="Image_261203_171543" src="https://github.com/user-attachments/assets/ec63d384-63ae-40f9-beed-db61fecde35c" />
-
+![Relevant Name](https://live.staticflickr.com/65535/55687517137_e71b121b44_z.jpg)
 
 # Final Milestone
 
